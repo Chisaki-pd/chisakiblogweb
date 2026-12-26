@@ -2,13 +2,13 @@
 
 export const siteConfig = {
   // 网站标题与博主信息
-  title: "-List-的个人博客网站 - 创作＆分享",
+  title: "-List-的个人博客网站",
   url: "https://chisakiblog.dpdns.org/",
   authorName: "-List-",
   bio: "欢迎来到我的博客",
 
   // 头像设置
-  avatarUrl: "admin/public/icon.jpg",
+  avatarUrl: "admin/public/icon.png",
 
   // 头像点击跳转链接（后台站点配置 websiteUrl，空则不跳转）
   websiteUrl: "https://chisakiblog.dpdns.org/",
