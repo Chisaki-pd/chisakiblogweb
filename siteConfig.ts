@@ -2,16 +2,16 @@
 
 export const siteConfig = {
   // 网站标题与博主信息
-  title: "My Blog",
-  url: "https://example.com/",
-  authorName: "Admin",
+  title: "-List-的个人博客网站 - 创作＆分享",
+  url: "https://chisakiblog.dpdns.org/",
+  authorName: "-List-",
   bio: "欢迎来到我的博客",
 
   // 头像设置
-  avatarUrl: "",
+  avatarUrl: "admin/public/icon.jpg",
 
   // 头像点击跳转链接（后台站点配置 websiteUrl，空则不跳转）
-  websiteUrl: "",
+  websiteUrl: "https://chisakiblog.dpdns.org/",
 
   // 背景设置
   useGradient: false,
@@ -33,15 +33,15 @@ export const siteConfig = {
 
   // 社交链接
   social: {
-    github: "",
-    bilibili: "",
+    github: "https://github.com/Chisaki-pd/",
+    bilibili: "https://space.bilibili.com/700095337",
     email: "",
     x: "",
     youtube: "",
   },
 
   // 站点信息
-  buildDate: "2026-06-26T00:00:00",
+  buildDate: "2026-12-26T15:07:00",
   icpConfig: {
     name: "",
     link: "",
@@ -53,5 +53,5 @@ export const siteConfig = {
 
   // 分类标题
   chatterTitle: "留言",
-  chatterDescription: "记录生活、技术与随想",
+  chatterDescription: "创作＆分享",
 };
